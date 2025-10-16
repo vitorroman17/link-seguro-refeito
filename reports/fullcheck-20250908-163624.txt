@@ -1,0 +1,22 @@
+﻿[Resumo]
+ Backend_OK     : PASS
+ Frontend99_OK  : PASS
+ Cloudflared_OK : PASS
+ Public_OK      : PASS
+
+[Processos] cloudflared=True  uvicorn_exe=False  uvicorn_py=True
+[Portas]     8000=True  99=True  20242=False
+[Local]      /healthz=200  safe=safe(positive_signals)  phish=dangerous(heuristics)
+[Público]    /=200  /healthz=200
+[DNS]        CNAME=  A=104.21.45.197; 172.67.218.128  AAAA=2606:4700:3033::6815:2dc5; 2606:4700:3033::ac43:da80
+
+[Logs/Uvicorn tail]
+INFO:     127.0.0.1:50564 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     2804:30c:d1f:e901:c1df:fedb:b22b:aa5:0 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50605 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50605 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50605 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     2804:30c:d1f:e901:c1df:fedb:b22b:aa5:0 - "GET /healthz HTTP/1.1" 200 OK
+
+[Logs/Cloudflared tail]
+

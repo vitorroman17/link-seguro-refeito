@@ -1,0 +1,27 @@
+2025-09-08T18:59:00Z INF Starting tunnel tunnelID=66ff7d96-b54e-4cac-ab63-29ab8a448309
+2025-09-08T18:59:00Z INF Version 2025.8.1 (Checksum b5d598b00cc3a28cabc5812d9f762819334614bae452db4e7f23eefe7b081556)
+2025-09-08T18:59:00Z INF GOOS: windows, GOVersion: go1.24.2, GoArch: amd64
+2025-09-08T18:59:01Z INF Settings: map[config:C:\Users\Noeli\.cloudflared\config.yml]
+2025-09-08T18:59:01Z INF cloudflared will not automatically update on Windows systems.
+2025-09-08T18:59:01Z INF Generated Connector ID: 4110b455-f7cf-4b04-a53d-d33ddf34b32b
+2025-09-08T18:59:01Z INF Initial protocol quic
+2025-09-08T18:59:01Z INF ICMP proxy will use 192.168.0.9 as source for IPv4
+2025-09-08T18:59:02Z INF ICMP proxy will use 2804:30c:d1f:e901:17d9:b7b5:1ad3:8ed0 in zone Wi-Fi as source for IPv6
+2025-09-08T18:59:03Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-08T18:59:03Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-08T18:59:03Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-08T18:59:04Z INF ICMP proxy will use 192.168.0.9 as source for IPv4
+2025-09-08T18:59:04Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=0 event=0 ip=198.41.200.233
+2025-09-08T18:59:05Z INF ICMP proxy will use 2804:30c:d1f:e901:17d9:b7b5:1ad3:8ed0 in zone Wi-Fi as source for IPv6
+2025-09-08T18:59:05Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2025-09-08T18:59:07Z INF Registered tunnel connection connIndex=0 connection=edc66fad-6180-4e4c-9aeb-d078293c7d20 event=0 ip=198.41.200.233 location=gru08 protocol=quic
+2025-09-08T18:59:07Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=1 event=0 ip=198.41.192.57
+2025-09-08T18:59:08Z INF Registered tunnel connection connIndex=1 connection=d277ac72-6a74-448b-bf00-9fe7f137466b event=0 ip=198.41.192.57 location=nvt01 protocol=quic
+2025-09-08T18:59:08Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.200.73
+2025-09-08T18:59:09Z INF Registered tunnel connection connIndex=2 connection=9353589a-f3b8-4858-b078-8388bcba1231 event=0 ip=198.41.200.73 location=gru18 protocol=quic
+2025-09-08T18:59:09Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=3 event=0 ip=198.41.192.7
+2025-09-08T18:59:09Z INF Registered tunnel connection connIndex=3 connection=7929724a-e6cc-487c-80b6-3c67349f033e event=0 ip=198.41.192.7 location=nvt01 protocol=quic
+2025-09-08T19:05:17Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 event=1 ingressRule=2 originService=http://localhost:99
+2025-09-08T19:05:17Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 dest=https://app.vitorroman.com.br/ event=0 ip=198.41.192.57 type=http
+2025-09-08T19:05:20Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 event=1 ingressRule=2 originService=http://localhost:99
+2025-09-08T19:05:20Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 dest=https://app.vitorroman.com.br/ event=0 ip=198.41.192.57 type=http

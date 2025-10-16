@@ -1,0 +1,8 @@
+INFO:     127.0.0.1:50197 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     2804:30c:d1f:e901:c1df:fedb:b22b:aa5:0 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50228 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50256 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50326 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50363 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50395 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     2804:30c:d1f:e901:c5a2:d7be:48c7:1cda:0 - "POST /validar_link HTTP/1.1" 200 OK

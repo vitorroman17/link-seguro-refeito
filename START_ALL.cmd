@@ -1,5 +1,3 @@
 @echo off
-powershell -NoProfile -ExecutionPolicy Bypass -File "C:\\link-seguro-refeito\start_all.ps1"
-pause
-
-
+setlocal
+powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File "%~dp0ops\start_all.ps1"

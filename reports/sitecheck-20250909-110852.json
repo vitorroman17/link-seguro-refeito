@@ -1,0 +1,25 @@
+{
+    "DNS_CNAME":  null,
+    "DNS_Has_A_or_AAAA":  true,
+    "DNS_OK":  true,
+    "Cloudflared_PID":  [
+                            3520,
+                            7384
+                        ],
+    "Cloudflared_Metrics_20242":  true,
+    "Cloudflared_Config_Snippet":  "tunnel: 66ff7d96-b54e-4cac-ab63-29ab8a448309……\ningress:……\n  - hostname: app.vitorroman.com.br……\n    path: /healthz……\n    service: http://127.0.0.1:8000……\n  - hostname: app.vitorroman.com.br……\n    path: /validar_link……\n    service: http://127.0.0.1:8000……\n  - hostname: app.vitorroman.com.br……\n    service: http://localhost:99……\n  - service: http_status:404……\n…",
+    "Cloudflared_OK":  true,
+    "Backend_Port8000_Listen":  true,
+    "Backend_Healthz_200":  true,
+    "Backend_SafeDecision":  "safe",
+    "Backend_OK":  true,
+    "Frontend_Port99_Listen":  true,
+    "Frontend_Local_OK":  true,
+    "Frontend_I18N_Present":  false,
+    "Public_Root_Status":  200,
+    "Public_Healthz_200":  true,
+    "Public_UTF8_OK":  true,
+    "Public_Cache_Control":  "",
+    "Public_Index_Cache_OK":  true,
+    "ALL_OK":  true
+}

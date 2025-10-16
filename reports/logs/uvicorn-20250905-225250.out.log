@@ -33,3 +33,24 @@ INFO:     181.216.112.49:0 - "OPTIONS /validar_link HTTP/1.1" 200 OK
 INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
 INFO:     181.216.112.49:0 - "OPTIONS /validar_link HTTP/1.1" 200 OK
 INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     2804:30c:d1f:e901:b105:c6c1:1a06:ec0c:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "OPTIONS /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "OPTIONS /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59496 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59496 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59496 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59505 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59505 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59505 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59554 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59554 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59554 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59554 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59558 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59558 - "GET /health HTTP/1.1" 404 Not Found

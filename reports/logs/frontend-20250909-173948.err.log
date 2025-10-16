@@ -1,0 +1,8 @@
+127.0.0.1 - - [09/Sep/2025 17:39:52] code 404, message File not found
+127.0.0.1 - - [09/Sep/2025 17:39:52] "GET /?v=20250909173951 HTTP/1.1" 404 -
+127.0.0.1 - - [09/Sep/2025 17:39:52] code 404, message File not found
+127.0.0.1 - - [09/Sep/2025 17:39:52] "GET /script.js?v=20250909173951 HTTP/1.1" 404 -
+127.0.0.1 - - [09/Sep/2025 17:39:52] code 404, message File not found
+127.0.0.1 - - [09/Sep/2025 17:39:52] "GET /?v=20250909173951 HTTP/1.1" 404 -
+127.0.0.1 - - [09/Sep/2025 17:39:52] code 404, message File not found
+127.0.0.1 - - [09/Sep/2025 17:39:52] "GET /script.js?v=20250909173951 HTTP/1.1" 404 -

@@ -1,0 +1,21 @@
+2025-09-08T18:45:30Z INF Starting tunnel tunnelID=66ff7d96-b54e-4cac-ab63-29ab8a448309
+2025-09-08T18:45:30Z INF Version 2025.8.1 (Checksum b5d598b00cc3a28cabc5812d9f762819334614bae452db4e7f23eefe7b081556)
+2025-09-08T18:45:30Z INF GOOS: windows, GOVersion: go1.24.2, GoArch: amd64
+2025-09-08T18:45:30Z INF Settings: map[config:C:\Users\Noeli\.cloudflared\config.yml cred-file:C:\Users\Noeli\.cloudflared\66ff7d96-b54e-4cac-ab63-29ab8a448309.json credentials-file:C:\Users\Noeli\.cloudflared\66ff7d96-b54e-4cac-ab63-29ab8a448309.json]
+2025-09-08T18:45:30Z INF cloudflared will not automatically update on Windows systems.
+2025-09-08T18:45:30Z INF Generated Connector ID: 6b7cc6d4-c525-46de-b581-80731623f583
+2025-09-08T18:45:30Z INF Initial protocol quic
+2025-09-08T18:45:30Z INF ICMP proxy will use 192.168.0.9 as source for IPv4
+2025-09-08T18:45:30Z INF ICMP proxy will use 2804:30c:d1f:e901:17d9:b7b5:1ad3:8ed0 in zone Wi-Fi as source for IPv6
+2025-09-08T18:45:30Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-08T18:45:30Z INF ICMP proxy will use 192.168.0.9 as source for IPv4
+2025-09-08T18:45:30Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=0 event=0 ip=198.41.200.73
+2025-09-08T18:45:31Z INF ICMP proxy will use 2804:30c:d1f:e901:17d9:b7b5:1ad3:8ed0 in zone Wi-Fi as source for IPv6
+2025-09-08T18:45:31Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2025-09-08T18:45:31Z INF Registered tunnel connection connIndex=0 connection=47d712e2-c282-42f0-b40a-1f492096c783 event=0 ip=198.41.200.73 location=gru08 protocol=quic
+2025-09-08T18:45:31Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=1 event=0 ip=198.41.192.47
+2025-09-08T18:45:32Z INF Registered tunnel connection connIndex=1 connection=18eab292-7ab0-4e9e-b488-b68085b5b3d6 event=0 ip=198.41.192.47 location=nvt01 protocol=quic
+2025-09-08T18:45:32Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.200.63
+2025-09-08T18:45:33Z INF Registered tunnel connection connIndex=2 connection=e197813c-9d0a-421c-b7cf-02e1ceb4b6e8 event=0 ip=198.41.200.63 location=gru02 protocol=quic
+2025-09-08T18:45:33Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=3 event=0 ip=198.41.192.57
+2025-09-08T18:45:34Z INF Registered tunnel connection connIndex=3 connection=9952e8b3-519f-4080-b703-46c6d5333f64 event=0 ip=198.41.192.57 location=nvt01 protocol=quic

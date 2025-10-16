@@ -1,0 +1,7 @@
+INFO:     127.0.0.1:50069 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     2804:30c:d1f:e901:c1df:fedb:b22b:aa5:0 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     2804:30c:d1f:e901:c5a2:d7be:48c7:1cda:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     2804:30c:d1f:e901:c5a2:d7be:48c7:1cda:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     2804:30c:d1f:e901:c5a2:d7be:48c7:1cda:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     2804:30c:d1f:e901:c5a2:d7be:48c7:1cda:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     2804:30c:d1f:e901:c5a2:d7be:48c7:1cda:0 - "GET / HTTP/1.1" 404 Not Found

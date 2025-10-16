@@ -1,0 +1,73 @@
+﻿FTPS / TUNNEL AUDIT  -  2025-09-10 14:49:32 -03:00
+Máquina: DESKTOP-2VTK1SO  |  Usuário: Noeli  |  SO: Microsoft Windows 10 Pro
+IPv4: 192.168.0.9
+
+Domínio: app.vitorroman.com.br
+DNS:
+  A -> 104.21.45.197
+  A -> 172.67.218.128
+  AAAA -> 2606:4700:3033::ac43:da80
+  AAAA -> 2606:4700:3033::6815:2dc5
+  CNAME -> 
+
+FTPS:
+  Control (21) ouvindo?    |   Público OK? False
+  Implícito (990) ouvindo?  |   Público OK? False
+  Passive range: 50000-50100
+
+Cloudflared:
+  Exe: C:\Program Files (x86)\cloudflared\cloudflared.exe
+  Version: cloudflared version 2025.8.1 (built 2025-08-21-1534 UTC)
+  PID: 6140
+  Config: C:\Users\Noeli\.cloudflared\config.yml
+  Tunnel ID: 66ff7d96-b54e-4cac-ab63-29ab8a448309
+  tunnel list:
+    You can obtain more detailed information for each tunnel with `cloudflared tunnel info <name/uuid>`
+    ID                                   NAME        CREATED              CONNECTIONS               
+    54b18c98-5788-477f-8ab9-589761cc8b28 link-seguro 2025-09-02T17:16:08Z                           
+    5d555b6d-b1fd-4e36-a4f2-6a231f071ecc sftp-tunnel 2025-08-07T20:59:14Z                           
+    66ff7d96-b54e-4cac-ab63-29ab8a448309 vitor-sftp  2025-08-27T18:41:44Z 1xgru02, 1xgru19, 2xnvt01 
+    e3af5d94-25b1-4085-9e3a-97c82d2a6ac4 wsl-nginx   2025-08-15T18:24:11Z                           
+  tunnel info:
+    NAME:     vitor-sftp
+    ID:       66ff7d96-b54e-4cac-ab63-29ab8a448309
+    CREATED:  2025-08-27 18:41:44.218425 +0000 UTC
+    
+    CONNECTOR ID                         CREATED              ARCHITECTURE  VERSION  ORIGIN IP      EDGE                      
+    47862372-8adf-4f39-8f1c-855dca2cc98d 2025-09-10T03:41:44Z windows_amd64 2025.8.1 131.161.144.86 1xgru02, 1xgru19, 2xnvt01 
+
+TCP em LISTEN (local):
+  127.0.0.1:99   PID=6980
+  :::135   PID=1056
+  0.0.0.0:135   PID=1056
+  192.168.0.9:139   PID=4
+  :::445   PID=4
+  0.0.0.0:554   PID=4496
+  :::554   PID=4496
+  :::2869   PID=4
+  0.0.0.0:5040   PID=6460
+  0.0.0.0:7070   PID=3908
+  :::7680   PID=13940
+  127.0.0.1:7768   PID=11836
+  127.0.0.1:8000   PID=3732
+  :::10243   PID=4
+  127.0.0.1:20241   PID=6140
+  0.0.0.0:28252   PID=3168
+  0.0.0.0:49664   PID=896
+  :::49664   PID=896
+  :::49665   PID=768
+  0.0.0.0:49665   PID=768
+  :::49666   PID=1548
+  0.0.0.0:49666   PID=1548
+  :::49667   PID=2044
+  0.0.0.0:49667   PID=2044
+  :::49668   PID=3660
+  0.0.0.0:49668   PID=3660
+  :::49669   PID=848
+  0.0.0.0:49669   PID=848
+  127.0.0.1:50911   PID=3304
+  127.0.0.1:50912   PID=3816
+  0.0.0.0:54034   PID=11836
+  0.0.0.0:57621   PID=11836
+  127.0.0.1:59137   PID=13148
+

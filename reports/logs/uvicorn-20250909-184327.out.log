@@ -1,0 +1,4 @@
+INFO:     127.0.0.1:57417 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     2804:30c:d1f:e901:89a5:b81b:7fa3:b9b3:0 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     52.230.164.187:0 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58001 - "GET /healthz HTTP/1.1" 200 OK

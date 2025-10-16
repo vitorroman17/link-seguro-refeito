@@ -1,0 +1,212 @@
+[
+  {
+    "Category": "Ambiente",
+    "Check": "PowerShell 7+",
+    "OK": true,
+    "Details": "7.5.3",
+    "FixHint": "Abra pwsh 7+"
+  },
+  {
+    "Category": "Ambiente",
+    "Check": "Admin (recomendado)",
+    "OK": true,
+    "Details": "Sim",
+    "FixHint": "Abra como Administrador p/ firewall/serviços"
+  },
+  {
+    "Category": "Estrutura",
+    "Check": "Raiz do projeto",
+    "OK": true,
+    "Details": "C:\\link-seguro-refeito",
+    "FixHint": "Ajuste -Root para a pasta descompactada"
+  },
+  {
+    "Category": "Estrutura",
+    "Check": "backend/",
+    "OK": true,
+    "Details": "C:\\link-seguro-refeito\\backend",
+    "FixHint": ""
+  },
+  {
+    "Category": "Estrutura",
+    "Check": "backend/app.py OU main.py",
+    "OK": true,
+    "Details": "Procura app.py ou main.py",
+    "FixHint": ""
+  },
+  {
+    "Category": "Estrutura",
+    "Check": "backend/requirements.txt",
+    "OK": true,
+    "Details": "Dependências Python",
+    "FixHint": ""
+  },
+  {
+    "Category": "Estrutura",
+    "Check": "frontend/",
+    "OK": true,
+    "Details": "C:\\link-seguro-refeito\\frontend",
+    "FixHint": ""
+  },
+  {
+    "Category": "Estrutura",
+    "Check": "frontend/index.html",
+    "OK": true,
+    "Details": "Página principal",
+    "FixHint": ""
+  },
+  {
+    "Category": "Estrutura",
+    "Check": "ops/",
+    "OK": true,
+    "Details": "C:\\link-seguro-refeito\\ops",
+    "FixHint": ""
+  },
+  {
+    "Category": "Estrutura",
+    "Check": "ops/docker-compose.yml",
+    "OK": true,
+    "Details": "Compose",
+    "FixHint": ""
+  },
+  {
+    "Category": "Estrutura",
+    "Check": "ops/cloudflared/config.yml",
+    "OK": false,
+    "Details": "Config Cloudflared (opcional)",
+    "FixHint": ""
+  },
+  {
+    "Category": "Ferramentas",
+    "Check": "Python disponível",
+    "OK": true,
+    "Details": "",
+    "FixHint": "Instale Python 3 e adicione ao PATH"
+  },
+  {
+    "Category": "Ferramentas",
+    "Check": "pip disponível",
+    "OK": true,
+    "Details": "",
+    "FixHint": ""
+  },
+  {
+    "Category": "Ferramentas",
+    "Check": "Node.js",
+    "OK": true,
+    "Details": "",
+    "FixHint": ""
+  },
+  {
+    "Category": "Ferramentas",
+    "Check": "npm",
+    "OK": true,
+    "Details": "Exception calling \"Start\" with \"0\" argument(s): \"An error occurred trying to start process 'npm' with working directory 'C:\\Windows\\system32'. O sistema não pode encontrar o arquivo especificado.\"",
+    "FixHint": ""
+  },
+  {
+    "Category": "Ferramentas",
+    "Check": "Docker CLI",
+    "OK": false,
+    "Details": "não encontrado",
+    "FixHint": ""
+  },
+  {
+    "Category": "Ferramentas",
+    "Check": "Docker Compose",
+    "OK": false,
+    "Details": "docker não instalado",
+    "FixHint": ""
+  },
+  {
+    "Category": "Ferramentas",
+    "Check": "cloudflared",
+    "OK": false,
+    "Details": "não encontrado",
+    "FixHint": ""
+  },
+  {
+    "Category": "Python/Backend",
+    "Check": "Import fastapi/uvicorn",
+    "OK": false,
+    "Details": "",
+    "FixHint": "Crie .venv e instale requirements.txt"
+  },
+  {
+    "Category": "Portas",
+    "Check": "Porta TCP 8000 aberta",
+    "OK": false,
+    "Details": "sem resposta",
+    "FixHint": ""
+  },
+  {
+    "Category": "Portas",
+    "Check": "Porta TCP 99 aberta",
+    "OK": false,
+    "Details": "sem resposta",
+    "FixHint": ""
+  },
+  {
+    "Category": "Portas",
+    "Check": "Porta TCP 8980 aberta",
+    "OK": false,
+    "Details": "sem resposta",
+    "FixHint": ""
+  },
+  {
+    "Category": "Portas",
+    "Check": "Porta TCP 5173 aberta",
+    "OK": false,
+    "Details": "sem resposta",
+    "FixHint": ""
+  },
+  {
+    "Category": "HTTP",
+    "Check": "http://localhost:8000/docs ou /healthz",
+    "OK": false,
+    "Details": "Backend dev (uvicorn)",
+    "FixHint": ""
+  },
+  {
+    "Category": "HTTP",
+    "Check": "http://localhost:8980/docs (docker)",
+    "OK": false,
+    "Details": "Backend via Docker",
+    "FixHint": ""
+  },
+  {
+    "Category": "HTTP",
+    "Check": "http://localhost:99",
+    "OK": false,
+    "Details": "Frontend",
+    "FixHint": ""
+  },
+  {
+    "Category": "HTTP",
+    "Check": "http://localhost:5173",
+    "OK": false,
+    "Details": "Dev server (Vite)",
+    "FixHint": ""
+  },
+  {
+    "Category": "Firewall",
+    "Check": "Inbound liberado 8000",
+    "OK": false,
+    "Details": "Não confirmado",
+    "FixHint": "Abra a porta se for expor localmente"
+  },
+  {
+    "Category": "Firewall",
+    "Check": "Inbound liberado 99",
+    "OK": false,
+    "Details": "Não confirmado",
+    "FixHint": "Abra a porta se for expor localmente"
+  },
+  {
+    "Category": "Firewall",
+    "Check": "Inbound liberado 8980",
+    "OK": false,
+    "Details": "Não confirmado",
+    "FixHint": "Abra a porta se for expor localmente"
+  }
+]

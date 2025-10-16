@@ -1,330 +1,257 @@
-/* ========= i18n ========= */
-const I18N = {
-  pt: {
-    title: "Link Seguro",
-    subtitle: "Verifique links de compras e possíveis golpes",
-    validate: "Validar Link",
-    hint:
-      "Dica: o endereço deve começar com <code>http://</code> ou <code>https://</code>.",
-    // Protect CTA
-    protect_cta_safe: "🛡️ Veja como se proteger",
-    protect_cta_warn: "⚠️ Dicas urgentes: proteja-se",
-    protect_cta_danger: "🚨 Atenção! Veja como se proteger agora",
-    protect_title: "Como se proteger",
-    tip_shop_title: "Compras on-line",
-    tip_link_title: "Links recebidos (e-mail/WhatsApp)",
-    tip_scam_title: "Se achar que caiu em golpe",
-    admin_title: "Painel Administrativo",
-    admin_inst: "Instituições ativas",
-    admin_block: "Links bloqueados/mês",
-    admin_users: "Usuários capacitados",
-    tips: {
-      shop: [
-        "Pague sempre dentro da plataforma (ex.: Mercado Livre). Evite PIX/transferência enviados por chat.",
-        "Prefira cartão de crédito (tem proteção contra fraudes). Desconfie de descontos exagerados.",
-        "Verifique o endereço do site (domínio legítimo, sem erros), cadeado e <em>https</em>.",
-        "Consulte a reputação/CNPJ e procure avaliações recentes.",
-        "Desconfie de pressão por “pagar agora”."
-      ],
-      links: [
-        "Desconfie de links recebidos por e-mail/WhatsApp/DM. Não clique em encurtadores sem pré-visualizar.",
-        "Confirme o remetente digitando o endereço do site no navegador (não responda pelo link).",
-        "Ative verificação em duas etapas (2FA) nas contas importantes.",
-        "Nunca envie senhas, códigos ou dados de cartão por chat.",
-        "Mantenha navegador e celular atualizados."
-      ],
-      scam: [
-        "Interrompa pagamentos (estorne/cancele). Contate o banco imediatamente.",
-        "Troque as senhas e deslogue sessões.",
-        "Registre BO e acione o Procon/Plataforma para disputa.",
-        "Guarde mensagens, comprovantes e prints como prova."
-      ]
-    },
-    ui_result: {
-      ok: { pill: "SEGURO", msg: "Este link não mostra sinais de atividade mal-intencionada. No entanto, permaneça vigilante enquanto navega." },
-      unknown: { pill: "DESCONHECIDO", msg: "Não foi possível confirmar com certeza." },
-      suspicious: { pill: "SUSPEITO", msg: "Cuidado. Pode ser arriscado." },
-      dangerous: { pill: "PERIGOSO", msg: "Não recomendamos abrir este link." }
-    }
-  },
-  en: {
-    title: "Safe Link",
-    subtitle: "Check shopping links and possible scams",
-    validate: "Check Link",
-    hint:
-      "Tip: the address must start with <code>http://</code> or <code>https://</code>.",
-    protect_cta_safe: "🛡️ See how to stay safe",
-    protect_cta_warn: "⚠️ Urgent tips: protect yourself",
-    protect_cta_danger: "🚨 Warning! Read safety tips now",
-    protect_title: "How to stay safe",
-    tip_shop_title: "Online shopping",
-    tip_link_title: "Links you receive (email/WhatsApp)",
-    tip_scam_title: "If you suspect fraud",
-    admin_title: "Admin Panel",
-    admin_inst: "Active institutions",
-    admin_block: "Blocked links / month",
-    admin_users: "Trained users",
-    tips: {
-      shop: [
-        "Pay inside the marketplace/app. Avoid direct bank transfers from chat.",
-        "Prefer credit card (fraud protection). Beware of unreal discounts.",
-        "Check the domain, padlock and <em>https</em>.",
-        "Search for reviews and official company data.",
-        "Beware of urgency pressure to pay now."
-      ],
-      links: [
-        "Be cautious with links via email/WhatsApp/DM. Avoid shortened URLs.",
-        "Confirm sender by typing the website directly.",
-        "Enable two-factor authentication (2FA).",
-        "Never share passwords, codes or card data in chat.",
-        "Keep your browser and phone updated."
-      ],
-      scam: [
-        "Stop payments and contact your bank.",
-        "Change passwords and sign out other sessions.",
-        "File a police report and open a dispute with the platform.",
-        "Keep proofs: messages, screenshots, receipts."
-      ]
-    },
-    ui_result: {
-      ok: { pill: "SAFE", msg: "This link seems safe." },
-      unknown: { pill: "UNKNOWN", msg: "We couldn't confirm for sure." },
-      suspicious: { pill: "SUSPICIOUS", msg: "Be careful. It may be risky." },
-      dangerous: { pill: "DANGEROUS", msg: "We do not recommend opening this link." }
-    }
-  },
-  es: {
-    title: "Enlace Seguro",
-    subtitle: "Verifique enlaces de compras y posibles estafas",
-    validate: "Validar Enlace",
-    hint:
-      "Sugerencia: la dirección debe empezar con <code>http://</code> o <code>https://</code>.",
-    protect_cta_safe: "🛡️ Cómo protegerse",
-    protect_cta_warn: "⚠️ Consejos urgentes: protégete",
-    protect_cta_danger: "🚨 ¡Atención! Lee cómo protegerte",
-    protect_title: "Cómo protegerse",
-    tip_shop_title: "Compras en línea",
-    tip_link_title: "Enlaces recibidos (correo/WhatsApp)",
-    tip_scam_title: "Si crees que caíste en una estafa",
-    admin_title: "Panel Administrativo",
-    admin_inst: "Instituciones activas",
-    admin_block: "Enlaces bloqueados/mes",
-    admin_users: "Usuarios capacitados",
-    tips: {
-      shop: [
-        "Paga dentro de la plataforma. Evita transferencias directas por chat.",
-        "Prefiere tarjeta de crédito. Desconfía de descuentos irreales.",
-        "Confirma el dominio, candado y <em>https</em>.",
-        "Busca reputación/CIF y reseñas recientes.",
-        "Cuidado con la prisa por pagar ya."
-      ],
-      links: [
-        "Desconfía de enlaces por correo/WhatsApp/DM. Evita acortadores.",
-        "Confirma el remitente escribiendo la web directamente.",
-        "Activa el doble factor (2FA).",
-        "No compartas contraseñas, códigos ni datos de tarjeta.",
-        "Mantén navegador y móvil actualizados."
-      ],
-      scam: [
-        "Detén pagos y contacta tu banco.",
-        "Cambia contraseñas y cierra sesiones.",
-        "Denuncia y abre disputa con la plataforma.",
-        "Guarda pruebas: mensajes, capturas, recibos."
-      ]
-    },
-    ui_result: {
-      ok: { pill: "SEGURO", msg: "Este enlace parece seguro." },
-      unknown: { pill: "DESCONOCIDO", msg: "No pudimos confirmar con certeza." },
-      suspicious: { pill: "SOSPECHOSO", msg: "Cuidado. Puede ser arriesgado." },
-      dangerous: { pill: "PELIGROSO", msg: "No recomendamos abrir este enlace." }
-    }
-  },
-  fr: {
-    title: "Lien Sûr",
-    subtitle: "Vérifiez les liens d’achat et les arnaques possibles",
-    validate: "Vérifier le lien",
-    hint:
-      "Astuce : l’adresse doit commencer par <code>http://</code> ou <code>https://</code>.",
-    protect_cta_safe: "🛡️ Comment se protéger",
-    protect_cta_warn: "⚠️ Conseils urgents : protégez-vous",
-    protect_cta_danger: "🚨 Attention ! Lisez comment vous protéger",
-    protect_title: "Comment se protéger",
-    tip_shop_title: "Achats en ligne",
-    tip_link_title: "Liens reçus (e-mail/WhatsApp)",
-    tip_scam_title: "Si vous pensez être victime d’une arnaque",
-    admin_title: "Tableau de bord",
-    admin_inst: "Institutions actives",
-    admin_block: "Liens bloqués / mois",
-    admin_users: "Utilisateurs formés",
-    tips: {
-      shop: [
-        "Payez dans la plateforme. Évitez les virements directs via chat.",
-        "Préférez la carte de crédit. Méfiez-vous des remises irréalistes.",
-        "Vérifiez le domaine, le cadenas et le <em>https</em>.",
-        "Cherchez les avis et les informations légales.",
-        "Méfiez-vous de l’urgence à payer tout de suite."
-      ],
-      links: [
-        "Soyez prudent avec les liens par e-mail/WhatsApp/DM. Évitez les URL raccourcies.",
-        "Confirmez l’expéditeur en tapant le site directement.",
-        "Activez l’authentification à deux facteurs (2FA).",
-        "Ne partagez jamais mots de passe, codes ou données de carte.",
-        "Maintenez navigateur et téléphone à jour."
-      ],
-      scam: [
-        "Arrêtez les paiements et contactez votre banque.",
-        "Changez vos mots de passe et fermez les sessions.",
-        "Déposez plainte et ouvrez un litige sur la plateforme.",
-        "Conservez les preuves : messages, captures, reçus."
-      ]
-    },
-    ui_result: {
-      ok: { pill: "SÛR", msg: "Ce lien semble sûr." },
-      unknown: { pill: "INCONNU", msg: "Impossible de confirmer avec certitude." },
-      suspicious: { pill: "SUSPECT", msg: "Attention. Cela peut être risqué." },
-      dangerous: { pill: "DANGEREUX", msg: "Nous déconseillons d’ouvrir ce lien." }
-    }
-  }
-};
+// === Link Seguro — script principal (com checklist dos 5 atributos) ===
 
-let currentLang = "pt";
-
-/* ========= helpers ========= */
+// util básico
 const $ = (sel) => document.querySelector(sel);
-const setHTML = (el, html) => (el.innerHTML = html);
-const t = (key) => {
-  const parts = key.split(".");
-  let ref = I18N[currentLang];
-  for (const p of parts) ref = ref?.[p];
-  return ref ?? key;
-};
 
-/* ========= render i18n ========= */
-function applyLang(lang = "pt") {
-  currentLang = lang;
-  document.documentElement.lang =
-    lang === "pt" ? "pt-BR" : lang === "en" ? "en" : lang;
+// pega elementos
+const input = $('#url');
+const btn   = $('#btn-validar');
+const out   = $('#resultado');
+const year  = $('#year');
 
-  // textos simples
-  document.querySelectorAll("[data-i18n]").forEach((node) => {
-    const key = node.getAttribute("data-i18n");
-    setHTML(node, t(key));
-  });
+// ano no rodapé
+if (year) year.textContent = String(new Date().getFullYear());
 
-  // listas de dicas
-  fillList("#tip_shop_list", t("tips.shop"));
-  fillList("#tip_link_list", t("tips.links"));
-  fillList("#tip_scam_list", t("tips.scam"));
+// menu mobile
+document.getElementById('navBurger')?.addEventListener('click', () => {
+  document.getElementById('mainNav')?.classList.toggle('open');
+});
 
-  // atualiza CTA de acordo com último veredito (se houver)
-  updateProtectionCTA(lastDecision ?? "unknown");
-}
-function fillList(sel, items) {
-  const ul = $(sel);
-  if (!ul) return;
-  ul.innerHTML = "";
-  (items || []).forEach((txt) => {
-    const li = document.createElement("li");
-    li.innerHTML = txt;
-    ul.appendChild(li);
+// tecla Enter também valida
+if (input) {
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      btn?.click();
+    }
   });
 }
 
-/* ========= validação ========= */
-const API_BASE =
-  location.hostname === "localhost" || location.hostname === "127.0.0.1"
-    ? "http://127.0.0.1:8000"
-    : "https://api.vitorroman.com.br";
+// clique do botão
+btn?.addEventListener('click', async () => {
+  const url = (input?.value || '').trim();
+  if (!url) {
+    renderMessage('Por favor, informe um endereço válido.', 'unkn');
+    return;
+  }
 
-const form = $("#linkForm");
-const input = $("#linkInput");
-const resBox = $("#resultado");
-
-let lastDecision = null;
-
-form.addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const url = input.value.trim();
-  if (!url) return;
-
-  renderResult("loading");
   try {
-    const r = await fetch(`${API_BASE}/validar_link`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
+    const resp = await fetch('/validar_link', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ url })
     });
-    const data = await r.json();
 
-    lastDecision = normalizeDecision(data?.decision);
-    renderResult(lastDecision);
-    updateProtectionCTA(lastDecision);
-  } catch {
-    lastDecision = "unknown";
-    renderResult("unknown");
-    updateProtectionCTA("unknown");
+    let data = null;
+    try { data = await resp.json(); } catch { /* mantém null */ }
+
+    // veredito principal
+    renderDecision(data, url);
+
+    // checklist dos 5 atributos
+    renderChecklist(data, url);
+
+  } catch (err) {
+    renderMessage('Erro ao contatar o validador. Tente novamente.', 'unkn');
   }
 });
 
-function normalizeDecision(d) {
-  if (!d) return "unknown";
-  const s = String(d).toLowerCase();
-  if (["danger", "perigoso", "dangerous"].includes(s)) return "dangerous";
-  if (["sus", "suspicious", "suspeito"].includes(s)) return "suspicious";
-  if (["ok", "safe", "seguro"].includes(s)) return "ok";
-  return "unknown";
-}
+// ===== Render do veredito =====
+function renderDecision(apiResp, inputUrl) {
+  if (!out) return;
 
-function renderResult(kind) {
-  if (kind === "loading") {
-    resBox.innerHTML = `<span class="pill-status pill-warn">...</span>`;
-    return;
+  const decision = String(apiResp?.decision || 'unknown').toLowerCase();
+  const body = document.body;
+
+  let sevClass = 'sev-unknown';
+  let badgeCls = 'unkn';
+  let label = 'Desconhecido';
+
+  if (decision === 'safe')  { sevClass = 'sev-safe';       badgeCls = 'safe'; label = 'Seguro'; }
+  if (decision === 'risky' || decision === 'malicious' || decision === 'dangerous') {
+    sevClass = 'sev-risky'; badgeCls = 'risk'; label = 'Perigoso';
   }
-  const map = t(`ui_result.${kind}`);
-  const pillClass =
-    kind === "ok" ? "pill-ok" : kind === "dangerous" ? "pill-bad" : "pill-warn";
+  if (decision === 'suspicious' || decision === 'attention' || decision === 'warning') {
+    sevClass = 'sev-attention'; badgeCls = 'attn'; label = 'Atenção';
+  }
 
-  resBox.innerHTML = `
-    <span class="pill-status ${pillClass}">${map.pill}</span>
-    <div class="result-msg">${map.msg}</div>
+  body.classList.remove('sev-safe', 'sev-risky', 'sev-attention', 'sev-unknown');
+  body.classList.add(sevClass);
+
+  const reasonsPos = apiResp?.extra?.positive_signals?.reasons || [];
+  const reasonsNeg = apiResp?.extra?.negative_signals?.reasons || [];
+  const hint = pickReasonText(decision, reasonsPos, reasonsNeg);
+
+  out.innerHTML = `
+    <p class="veredito ${badgeCls}">Veredito: ${label}</p>
+    ${hint ? `<p class="explain">${hint}</p>` : ''}
   `;
 }
 
-/* ========= proteção: CTA + abertura automática ========= */
-const btnProtecao = $("#btnProtecao");
-const boxProtecao = $("#boxProtecao");
+// escolhe um texto curto de motivo (opcional)
+function pickReasonText(decision, pos, neg) {
+  const firstNeg = Array.isArray(neg) && neg.length ? String(neg[0]) : '';
+  const firstPos = Array.isArray(pos) && pos.length ? String(pos[0]) : '';
 
-btnProtecao.addEventListener("click", () => {
-  const open = boxProtecao.classList.contains("hidden");
-  setProtectOpen(open);
-});
-
-function setProtectOpen(open) {
-  boxProtecao.classList.toggle("hidden", !open);
-  btnProtecao.setAttribute("aria-expanded", String(open));
+  if (decision === 'safe') {
+    return firstPos || 'TLS válido e domínio estabelecido; sem sinais de abuso.';
+  }
+  if (decision === 'risky' || decision === 'malicious' || decision === 'dangerous') {
+    return firstNeg || 'Sinais críticos (certificado inválido, reputação negativa ou URL suspeita).';
+  }
+  if (decision === 'suspicious' || decision === 'attention' || decision === 'warning') {
+    return firstNeg || 'Sinais mistos (domínio recente ou práticas de segurança incompletas).';
+  }
+  return '';
 }
 
-function updateProtectionCTA(decision) {
-  btnProtecao.classList.remove("is-bad", "is-warn");
+// render simples
+function renderMessage(text, kind = 'unkn') {
+  if (!out) return;
+  out.innerHTML = `<p class="veredito ${kind}">${escapeHtml(text)}</p>`;
+}
 
-  if (decision === "dangerous") {
-    btnProtecao.classList.add("is-bad");
-    btnProtecao.innerText = t("protect_cta_danger");
-    setProtectOpen(true); // abre automaticamente
-  } else if (decision === "suspicious" || decision === "unknown") {
-    btnProtecao.classList.add("is-warn");
-    btnProtecao.innerText = t("protect_cta_warn");
-    setProtectOpen(false);
-  } else {
-    btnProtecao.innerText = t("protect_cta_safe");
-    setProtectOpen(false);
+// ===== CHECKLIST (5 atributos) =====
+function analyzeUrlPattern(inputUrl) {
+  try {
+    const u = new URL(inputUrl);
+    const host = u.hostname || '';
+    const hasIP  = /^(?:\d{1,3}\.){3}\d{1,3}$/.test(host);
+    const hasAt  = inputUrl.includes('@');
+    const isPuny = host.startsWith('xn--');
+    const tld = host.split('.').pop() || '';
+    const riskyTLDs = new Set(['top','xyz','gq','cf','tk','link','biz','work','click']);
+    const tldRisk = riskyTLDs.has(tld.toLowerCase());
+    const isHttps = u.protocol.toLowerCase() === 'https:';
+    return { hasIP, hasAt, isPuny, tldRisk, isHttps };
+  } catch {
+    return { hasIP:false, hasAt:false, isPuny:false, tldRisk:false, isHttps:false };
   }
 }
 
-/* ========= troca de idioma ========= */
-document.querySelectorAll(".lang-switch [data-lang]").forEach((b) => {
-  b.addEventListener("click", () => applyLang(b.dataset.lang));
-});
+function pickIcon(state) {
+  if (state === 'ok')  return '✓';
+  if (state === 'bad') return '✗';
+  return '–';
+}
 
-// inicial
-applyLang("pt");
+function buildChecklistItems(apiResp, inputUrl) {
+  const items = [];
+  const tls   = apiResp?.extra?.tls || {};
+  const rdap  = apiResp?.extra?.rdap || {};
+  const net   = apiResp?.extra?.net_error || null;
+  const otx   = apiResp?.extra?.otx || {};
+  const http  = apiResp?.http || {};
+  const urlp  = analyzeUrlPattern(inputUrl);
+
+  // 1) Conexão segura
+  let c1_state = 'na';
+  let c1_desc  = 'Não foi possível verificar.';
+  if (urlp.isHttps) {
+    if (typeof tls.valid === 'boolean') {
+      c1_state = tls.valid ? 'ok' : 'bad';
+      c1_desc  = tls.valid ? 'Tem HTTPS e certificado válido.' : 'Certificado inválido/expirado ou não corresponde.';
+    } else {
+      c1_state = 'ok';
+      c1_desc  = 'Conexão HTTPS detectada.';
+    }
+  } else {
+    c1_state = 'bad';
+    c1_desc  = 'Sem HTTPS — navegação não é criptografada.';
+  }
+  items.push({ key: 'Conexão segura (HTTPS + certificado)', state: c1_state, desc: c1_desc });
+
+  // 2) Idade do domínio (RDAP)
+  let c2_state = 'na';
+  let c2_desc  = 'Não foi possível obter a idade do domínio.';
+  const days = typeof rdap.created_days === 'number' ? rdap.created_days : null;
+  if (days !== null) {
+    if (days >= 365)      { c2_state = 'ok';  c2_desc = 'Domínio estabelecido (≥ 1 ano).'; }
+    else if (days <= 90)  { c2_state = 'bad'; c2_desc = 'Domínio muito novo (≤ 90 dias).'; }
+    else                  { c2_state = 'na';  c2_desc = 'Domínio com poucos meses — use com cautela.'; }
+  }
+  items.push({ key: 'Idade do domínio', state: c2_state, desc: c2_desc });
+
+  // 3) Reputação em listas de abuso (OTX)
+  let c3_state = 'na';
+  let c3_desc  = 'Não verificado em listas externas.';
+  if (otx && otx.used === true) {
+    const hits = Number(otx.hits || 0);
+    if (hits > 0) { c3_state = 'bad'; c3_desc = 'Relatos em listas de abuso (phishing/malware).'; }
+    else          { c3_state = 'ok';  c3_desc = 'Sem ocorrências em fontes consultadas.'; }
+  }
+  items.push({ key: 'Reputação em listas de abuso', state: c3_state, desc: c3_desc });
+
+  // 4) Site responde (sem erro de rede)
+  let c4_state = 'na';
+  let c4_desc  = 'Não foi possível confirmar a resposta.';
+  const status = Number(http.status || apiResp?.status || 0);
+  if (net) {
+    c4_state = 'bad'; c4_desc = 'Erro de rede (timeout/DNS/TLS).';
+  } else if (status >= 200 && status < 400) {
+    c4_state = 'ok';  c4_desc = 'Site respondeu normalmente.';
+  } else if (status >= 500) {
+    c4_state = 'bad'; c4_desc = 'Erro do servidor (5xx).';
+  } else if (status >= 400 && status < 500) {
+    c4_state = 'na';  c4_desc = 'Página específica não encontrada (4xx).';
+  }
+  items.push({ key: 'Site responde (sem erro de rede)', state: c4_state, desc: c4_desc });
+
+  // 5) URL limpa (sem IP/@/homógrafo)
+  let c5_state = 'ok';
+  let c5_desc  = 'Sem padrões suspeitos na URL.';
+  if (urlp.hasIP || urlp.hasAt || urlp.isPuny || urlp.tldRisk) {
+    c5_state = 'bad';
+    const flags = [];
+    if (urlp.hasIP)  flags.push('IP no host');
+    if (urlp.hasAt)  flags.push("'@' na URL");
+    if (urlp.isPuny) flags.push('homógrafo (xn--)');
+    if (urlp.tldRisk)flags.push('TLD atípico');
+    c5_desc = 'Padrões suspeitos: ' + flags.join(', ') + '.';
+  }
+  items.push({ key: 'URL limpa (sem IP/@/homógrafo)', state: c5_state, desc: c5_desc });
+
+  return items;
+}
+
+function renderChecklist(apiResp, inputUrl) {
+  const resultado = document.getElementById('resultado');
+  if (!resultado) return;
+
+  let host = document.getElementById('checklist');
+  if (!host) {
+    host = document.createElement('div');
+    host.id = 'checklist';
+    host.className = 'checklist';
+    resultado.appendChild(host);
+  }
+
+  const items = buildChecklistItems(apiResp, inputUrl);
+
+  host.innerHTML = `
+    <h3>Checklist de segurança</h3>
+    <ul>
+      ${items.map(it => `
+        <li class="check-item ${it.state}">
+          <span class="ico">${pickIcon(it.state)}</span>
+          <span>
+            <span class="title">${escapeHtml(it.key)}</span>
+            <span class="desc">${escapeHtml(it.desc)}</span>
+          </span>
+        </li>
+      `).join('')}
+    </ul>
+  `.trim();
+
+  host.hidden = false;
+}
+
+// util para escapar HTML nas descrições
+function escapeHtml(s) {
+  return String(s)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#39;');
+}

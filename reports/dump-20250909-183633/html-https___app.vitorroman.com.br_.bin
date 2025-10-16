@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Link Seguro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <h1 class="app-title">🔒 <span data-i18n="title">Link Seguro</span></h1>
+      <nav class="lang-switch" id="langSwitch" aria-label="Selecionar idioma">
+        <button class="pill is-active" data-lang="pt" aria-checked="true" aria-label="Português">🇧🇷 PT</button>
+        <button class="pill" data-lang="en" aria-checked="false" aria-label="English">🇺🇸 EN</button>
+        <button class="pill" data-lang="es" aria-checked="false" aria-label="Español">🇪🇸 ES</button>
+        <button class="pill" data-lang="fr" aria-checked="false" aria-label="Français">🇫🇷 FR</button>
+      </nav>
+    </header>
+
+    <section class="card input-card" aria-label="Validador de link">
+      <form id="linkForm" autocomplete="off" novalidate>
+        <input type="url" id="linkInput" class="url" inputmode="url"
+               placeholder="https://exemplo.com" aria-label="Cole o link aqui" required>
+        <button id="btnValidar" class="cta" type="submit" data-i18n="validate">Validar Link</button>
+      </form>
+      <p class="tip" data-i18n="tip_protocol">Dica: o endereço deve começar com <code>http://</code> ou <code>https://</code>.</p>
+      <div id="result" class="result" aria-live="polite"></div>
+    </section>
+
+    <section class="card adv">
+      <h2 class="adv-title">💡 <span data-i18n="adv_title">Veja como se proteger</span></h2>
+      <ul id="adv_list" class="bullet"></ul>
+    </section>
+
+    <section class="card admin" aria-label="Painel Administrativo">
+      <h2>📊 <span data-i18n="admin_title">Painel Administrativo</span></h2>
+      <ul class="bullet">
+        <li><span data-i18n="admin_inst">Instituições ativas</span>: 10</li>
+        <li><span data-i18n="admin_block">Links bloqueados/mês</span>: 5.000</li>
+        <li><span data-i18n="admin_users">Usuários capacitados</span>: 50</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- sem ?v=... para evitar 404 do http.server -->
+  <script src="script.js"></script>
+</body>
+</html>

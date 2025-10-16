@@ -1,0 +1,309 @@
+2025-09-08T22:20:51Z INF Starting tunnel tunnelID=66ff7d96-b54e-4cac-ab63-29ab8a448309
+2025-09-08T22:20:51Z INF Version 2025.8.1 (Checksum b5d598b00cc3a28cabc5812d9f762819334614bae452db4e7f23eefe7b081556)
+2025-09-08T22:20:51Z INF GOOS: windows, GOVersion: go1.24.2, GoArch: amd64
+2025-09-08T22:20:51Z INF Settings: map[config:C:\Users\Noeli\.cloudflared\config.yml]
+2025-09-08T22:20:51Z INF cloudflared will not automatically update on Windows systems.
+2025-09-08T22:20:52Z INF Generated Connector ID: 51af2629-9201-4ef0-aacc-bbed781fcecf
+2025-09-08T22:20:52Z INF Initial protocol quic
+2025-09-08T22:20:52Z INF ICMP proxy will use 192.168.0.9 as source for IPv4
+2025-09-08T22:20:52Z INF ICMP proxy will use 2804:30c:d1f:e901:17d9:b7b5:1ad3:8ed0 in zone Wi-Fi as source for IPv6
+2025-09-08T22:20:52Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-08T22:20:52Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-08T22:20:52Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-08T22:20:52Z INF ICMP proxy will use 192.168.0.9 as source for IPv4
+2025-09-08T22:20:52Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2025-09-08T22:20:52Z INF ICMP proxy will use 2804:30c:d1f:e901:17d9:b7b5:1ad3:8ed0 in zone Wi-Fi as source for IPv6
+2025-09-08T22:20:52Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2025-09-08T22:20:53Z INF Registered tunnel connection connIndex=0 connection=99f97406-0569-4c87-bffe-12a0f8687eb5 event=0 ip=198.41.192.27 location=nvt01 protocol=quic
+2025-09-08T22:20:53Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=1 event=0 ip=198.41.200.53
+2025-09-08T22:20:53Z INF Registered tunnel connection connIndex=1 connection=a6394bef-c32d-455d-bca3-f3afc1bd8e2f event=0 ip=198.41.200.53 location=gru02 protocol=quic
+2025-09-08T22:20:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:20:54Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:20:54Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:20:54Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:20:54Z INF Retrying connection in up to 2s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:20:55Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=3 event=0 ip=198.41.200.13
+2025-09-08T22:20:55Z INF Registered tunnel connection connIndex=3 connection=4fb6d87d-b0a1-41b2-9b9e-4f169d33795d event=0 ip=198.41.200.13 location=gru18 protocol=quic
+2025-09-08T22:20:56Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:21:13Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:21:13Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:21:13Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:21:13Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:21:13Z INF Retrying connection in up to 4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:21:14Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:21:19Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:21:19Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:21:19Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:21:19Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:21:19Z INF Retrying connection in up to 8s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:21:21Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:22:13Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:22:13Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:22:13Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:22:13Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:22:13Z INF Retrying connection in up to 16s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:22:28Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:24:04Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:24:04Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:24:04Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:24:04Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:24:04Z INF Retrying connection in up to 32s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:24:24Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:26:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:26:42Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:26:42Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:26:42Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:26:42Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:27:13Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:29:43Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:29:43Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:29:43Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:29:43Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:29:43Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:30:11Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:33:28Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:33:28Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:33:28Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:33:28Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:33:28Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:33:45Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:34:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:34:40Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:34:40Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:34:40Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:34:40Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:34:40Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:38:11Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:38:11Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:38:11Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:38:11Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:38:11Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:38:43Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:41:35Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:41:35Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:41:35Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:41:35Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:41:35Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:41:40Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:42:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:42:42Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:42:42Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:42:42Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:42:42Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:42:44Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:44:03Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:44:03Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:44:03Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:44:03Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:44:03Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:44:27Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:46:26Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:46:26Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:46:26Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:46:26Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:46:26Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:46:49Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:48:35Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:48:36Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:48:36Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:48:36Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:48:36Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:48:53Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:52:53Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:52:53Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:52:53Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:52:53Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:52:53Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:52:58Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T22:55:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:55:36Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:55:36Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:55:36Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:55:36Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T22:56:00Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:00:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:00:36Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:00:36Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:00:36Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:00:36Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:00:44Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:04:06Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:04:06Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:04:06Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:04:06Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:04:06Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:04:16Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:09:17Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:09:17Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:09:17Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:09:17Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:09:17Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:09:43Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:13:21Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:13:21Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:13:21Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:13:21Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:13:21Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:13:28Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:15:46Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:15:46Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:15:46Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:15:46Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:15:46Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:16:14Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:19:33Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:19:33Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:19:33Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:19:33Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:19:33Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:20:02Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:23:16Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:23:16Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:23:16Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:23:16Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:23:16Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:23:45Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:29:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:29:00Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:29:00Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:29:00Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:29:00Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:29:10Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:34:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:34:01Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:34:01Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:34:01Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:34:01Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:34:21Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:37:08Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:37:08Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:37:08Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:37:08Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:37:08Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:37:33Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:39:53Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:39:53Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:39:53Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:39:53Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:39:53Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:40:05Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:41:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:41:00Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:41:00Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:41:00Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:41:00Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:41:20Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:44:12Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:44:12Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:44:12Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:44:12Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:44:12Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:44:32Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:45:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:45:42Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:45:42Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:45:42Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:45:42Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:46:08Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:49:27Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:49:27Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:49:27Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:49:27Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:49:27Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:49:52Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:50:07Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:50:07Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:50:07Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:50:07Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:50:07Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:50:26Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:51:35Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:51:35Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:51:35Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:51:35Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:51:35Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:51:57Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:54:49Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:54:49Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:54:49Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:54:49Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:54:49Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:55:14Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-08T23:57:26Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:57:26Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:57:26Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:57:26Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:57:26Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-08T23:57:29Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:00:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:00:40Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:00:40Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:00:40Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:00:40Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:00:57Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:03:43Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:03:43Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:03:43Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:03:43Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:03:43Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:03:49Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:08:26Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:08:26Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:08:26Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:08:26Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:08:26Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:08:50Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:10:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:10:29Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:10:29Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:10:29Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:10:29Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:10:37Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:14:07Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:14:07Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:14:07Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:14:07Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:14:08Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:14:11Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:18:02Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:18:02Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:18:02Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:18:02Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:18:02Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:18:03Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:20:51Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:20:51Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:20:51Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:20:51Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:20:51Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:21:13Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:26:14Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:26:14Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:26:14Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:26:14Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:26:14Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:26:33Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:29:59Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:29:59Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:29:59Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:29:59Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:29:59Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:30:00Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:32:46Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:32:46Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:32:46Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:32:46Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:32:46Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:33:05Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:34:18Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:34:18Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:34:18Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:34:18Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:34:18Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:34:49Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2
+2025-09-09T00:35:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:35:40Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:35:40Z WRN failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:35:40Z WRN Serve tunnel error error="control stream encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:35:40Z INF Retrying connection in up to 1m4s connIndex=2 event=0 ip=198.41.192.107
+2025-09-09T00:35:59Z WRN Connection terminated error="control stream encountered a failure while serving" connIndex=2

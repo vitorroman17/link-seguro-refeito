@@ -1,0 +1,51 @@
+2025-09-09T14:04:03Z INF Starting tunnel tunnelID=66ff7d96-b54e-4cac-ab63-29ab8a448309
+2025-09-09T14:04:03Z INF Version 2025.8.1 (Checksum b5d598b00cc3a28cabc5812d9f762819334614bae452db4e7f23eefe7b081556)
+2025-09-09T14:04:03Z INF GOOS: windows, GOVersion: go1.24.2, GoArch: amd64
+2025-09-09T14:04:03Z INF Settings: map[config:C:\Users\Noeli\.cloudflared\config.yml]
+2025-09-09T14:04:03Z INF cloudflared will not automatically update on Windows systems.
+2025-09-09T14:04:03Z INF Generated Connector ID: 3d30a786-fa34-413c-bc3f-50806291c8c7
+2025-09-09T14:04:03Z INF Initial protocol quic
+2025-09-09T14:04:03Z INF ICMP proxy will use 192.168.0.9 as source for IPv4
+2025-09-09T14:04:03Z INF ICMP proxy will use 2804:30c:d1f:e901:17d9:b7b5:1ad3:8ed0 in zone Wi-Fi as source for IPv6
+2025-09-09T14:04:03Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-09T14:04:03Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-09T14:04:03Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-09T14:04:03Z INF ICMP proxy will use 192.168.0.9 as source for IPv4
+2025-09-09T14:04:03Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2025-09-09T14:04:04Z INF ICMP proxy will use 2804:30c:d1f:e901:17d9:b7b5:1ad3:8ed0 in zone Wi-Fi as source for IPv6
+2025-09-09T14:04:04Z INF Starting metrics server on 127.0.0.1:20242/metrics
+2025-09-09T14:04:05Z INF Registered tunnel connection connIndex=0 connection=d3cafe75-fbae-4f65-a6c4-a66bbba01bff event=0 ip=198.41.200.53 location=gru18 protocol=quic
+2025-09-09T14:04:05Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=1 event=0 ip=198.41.192.7
+2025-09-09T14:04:06Z INF Registered tunnel connection connIndex=1 connection=7de81ae2-e1fc-457a-94b8-e51cbee887bf event=0 ip=198.41.192.7 location=nvt01 protocol=quic
+2025-09-09T14:04:06Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.200.23
+2025-09-09T14:04:06Z INF Registered tunnel connection connIndex=2 connection=b3fff7ee-4a32-4e3b-b2b5-c72ec6a82bca event=0 ip=198.41.200.23 location=gru02 protocol=quic
+2025-09-09T14:04:07Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=3 event=0 ip=198.41.192.57
+2025-09-09T14:04:07Z INF Registered tunnel connection connIndex=3 connection=9e1209d2-90a0-4af4-b7f2-95bf3e5ee872 event=0 ip=198.41.192.57 location=nvt01 protocol=quic
+2025-09-09T14:55:03Z ERR failed to accept incoming stream requests error="failed to accept QUIC stream: Application error 0x0 (remote)" connIndex=1 event=0 ip=198.41.192.7
+2025-09-09T14:55:03Z ERR failed to run the datagram handler error="context canceled" connIndex=1 event=0 ip=198.41.192.7
+2025-09-09T14:55:03Z WRN failed to serve tunnel connection error="datagram manager encountered a failure while serving" connIndex=1 event=0 ip=198.41.192.7
+2025-09-09T14:55:03Z WRN Serve tunnel error error="datagram manager encountered a failure while serving" connIndex=1 event=0 ip=198.41.192.7
+2025-09-09T14:55:03Z INF Retrying connection in up to 1s connIndex=1 event=0 ip=198.41.192.7
+2025-09-09T14:55:05Z WRN Connection terminated error="datagram manager encountered a failure while serving" connIndex=1
+2025-09-09T14:55:05Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=1 event=0 ip=198.41.192.7
+2025-09-09T14:55:06Z INF Registered tunnel connection connIndex=1 connection=0d8e89fc-e0f5-47f8-8718-d86fdc4cdce2 event=0 ip=198.41.192.7 location=nvt01 protocol=quic
+2025-09-09T15:41:16Z ERR failed to run the datagram handler error="context canceled" connIndex=3 event=0 ip=198.41.192.57
+2025-09-09T15:41:16Z ERR failed to accept incoming stream requests error="failed to accept QUIC stream: Application error 0x0 (remote)" connIndex=3 event=0 ip=198.41.192.57
+2025-09-09T15:41:16Z WRN failed to serve tunnel connection error="datagram manager encountered a failure while serving" connIndex=3 event=0 ip=198.41.192.57
+2025-09-09T15:41:16Z WRN Serve tunnel error error="datagram manager encountered a failure while serving" connIndex=3 event=0 ip=198.41.192.57
+2025-09-09T15:41:16Z INF Retrying connection in up to 1s connIndex=3 event=0 ip=198.41.192.57
+2025-09-09T15:41:17Z WRN Connection terminated error="datagram manager encountered a failure while serving" connIndex=3
+2025-09-09T15:41:28Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=3 event=0 ip=198.41.192.57
+2025-09-09T15:41:29Z INF Registered tunnel connection connIndex=3 connection=18ff2abc-9e96-4d56-a3aa-c9ce32cff519 event=0 ip=198.41.192.57 location=nvt01 protocol=quic
+2025-09-09T17:14:27Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 event=1 ingressRule=2 originService=http://localhost:99
+2025-09-09T17:14:27Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 dest=https://app.vitorroman.com.br/?v=20250909141420 event=0 ip=198.41.192.7 type=http
+2025-09-09T17:14:27Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=3 event=1 ingressRule=2 originService=http://localhost:99
+2025-09-09T17:14:27Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=3 dest=https://app.vitorroman.com.br/script.20250909141420.js event=0 ip=198.41.192.57 type=http
+2025-09-09T17:20:47Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 event=1 ingressRule=2 originService=http://localhost:99
+2025-09-09T17:20:47Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 dest=https://app.vitorroman.com.br/?v=20250909141420 event=0 ip=198.41.192.7 type=http
+2025-09-09T17:20:47Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=3 event=1 ingressRule=2 originService=http://localhost:99
+2025-09-09T17:20:47Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=3 dest=https://app.vitorroman.com.br/script.20250909141420.js event=0 ip=198.41.192.57 type=http
+2025-09-09T20:37:29Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 event=1 ingressRule=2 originService=http://localhost:99
+2025-09-09T20:37:29Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 dest=https://app.vitorroman.com.br/?v=20250909173723 event=0 ip=198.41.192.7 type=http
+2025-09-09T20:37:29Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=3 event=1 ingressRule=2 originService=http://localhost:99
+2025-09-09T20:37:29Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=3 dest=https://app.vitorroman.com.br/script.js?v=20250909173723 event=0 ip=198.41.192.57 type=http

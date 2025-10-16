@@ -1,0 +1,25 @@
+2025-09-08T18:59:29Z INF Starting tunnel tunnelID=66ff7d96-b54e-4cac-ab63-29ab8a448309
+2025-09-08T18:59:31Z INF Version 2025.8.1 (Checksum b5d598b00cc3a28cabc5812d9f762819334614bae452db4e7f23eefe7b081556)
+2025-09-08T18:59:32Z INF GOOS: windows, GOVersion: go1.24.2, GoArch: amd64
+2025-09-08T18:59:33Z INF Settings: map[config:C:\Users\Noeli\.cloudflared\config.yml]
+2025-09-08T18:59:34Z INF cloudflared will not automatically update on Windows systems.
+2025-09-08T18:59:34Z INF Generated Connector ID: c646617a-daac-4efb-b2ac-59d02f1fc1c5
+2025-09-08T18:59:35Z INF Initial protocol quic
+2025-09-08T18:59:35Z INF ICMP proxy will use 192.168.0.9 as source for IPv4
+2025-09-08T18:59:39Z INF ICMP proxy will use 2804:30c:d1f:e901:17d9:b7b5:1ad3:8ed0 in zone Wi-Fi as source for IPv6
+2025-09-08T18:59:40Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-08T18:59:40Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-08T18:59:40Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2025-09-08T18:59:40Z INF ICMP proxy will use 192.168.0.9 as source for IPv4
+2025-09-08T18:59:41Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=0 event=0 ip=198.41.200.43
+2025-09-08T18:59:41Z INF ICMP proxy will use 2804:30c:d1f:e901:17d9:b7b5:1ad3:8ed0 in zone Wi-Fi as source for IPv6
+2025-09-08T18:59:41Z INF Starting metrics server on 127.0.0.1:20242/metrics
+2025-09-08T18:59:41Z INF Registered tunnel connection connIndex=0 connection=080e68f1-b674-40f4-9e52-148d3e5b1df8 event=0 ip=198.41.200.43 location=gru17 protocol=quic
+2025-09-08T18:59:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=1 event=0 ip=198.41.192.77
+2025-09-08T18:59:42Z INF Registered tunnel connection connIndex=1 connection=72e92ac8-2978-458e-aa73-aef3abdf75a3 event=0 ip=198.41.192.77 location=nvt01 protocol=quic
+2025-09-08T18:59:43Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.200.63
+2025-09-08T18:59:44Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=3 event=0 ip=198.41.192.167
+2025-09-08T18:59:44Z INF Registered tunnel connection connIndex=2 connection=263bab75-d9a9-4220-94e3-22328c9d9afa event=0 ip=198.41.200.63 location=gru18 protocol=quic
+2025-09-08T18:59:44Z INF Registered tunnel connection connIndex=3 connection=cf839b00-75d2-4359-91a7-79a28e21e7c8 event=0 ip=198.41.192.167 location=nvt01 protocol=quic
+2025-09-08T19:03:10Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 event=1 ingressRule=2 originService=http://localhost:99
+2025-09-08T19:03:10Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp [::1]:99: connectex: Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente." connIndex=1 dest=https://app.vitorroman.com.br/ event=0 ip=198.41.192.77 type=http

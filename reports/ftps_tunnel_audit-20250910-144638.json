@@ -1,0 +1,285 @@
+﻿{
+    "GeneratedAt":  "2025-09-10 14:49:32 -03:00",
+    "Machine":  {
+                    "ComputerName":  "DESKTOP-2VTK1SO",
+                    "UserName":  "Noeli",
+                    "OS":  "Microsoft Windows 10 Pro",
+                    "IPv4":  "192.168.0.9"
+                },
+    "Domain":  "app.vitorroman.com.br",
+    "FTPS":  {
+                 "ControlPort":  21,
+                 "ImplicitPort":  990,
+                 "PassiveRange":  "50000-50100",
+                 "Local_21_Listening":  null,
+                 "Local_990_Listening":  null,
+                 "Public_21_Reachable":  false,
+                 "Public_990_Reachable":  false,
+                 "Services":  {
+
+                              },
+                 "Bindings":  {
+
+                              },
+                 "FirewallRules":  [
+
+                                   ]
+             },
+    "Cloudflared":  {
+                        "Exe":  "C:\\Program Files (x86)\\cloudflared\\cloudflared.exe",
+                        "Version":  "cloudflared version 2025.8.1 (built 2025-08-21-1534 UTC)",
+                        "Process":  {
+                                        "PID":  6140,
+                                        "Cmd":  "\"C:\\Program Files (x86)\\cloudflared\\cloudflared.exe\" tunnel --config C:\\Users\\Noeli\\.cloudflared\\config.yml run 66ff7d96-b54e-4cac-ab63-29ab8a448309 "
+                                    },
+                        "ConfigPath":  "C:\\Users\\Noeli\\.cloudflared\\config.yml",
+                        "TunnelId":  "66ff7d96-b54e-4cac-ab63-29ab8a448309",
+                        "TunnelList":  [
+                                           "You can obtain more detailed information for each tunnel with `cloudflared tunnel info \u003cname/uuid\u003e`",
+                                           "ID                                   NAME        CREATED              CONNECTIONS               ",
+                                           "54b18c98-5788-477f-8ab9-589761cc8b28 link-seguro 2025-09-02T17:16:08Z                           ",
+                                           "5d555b6d-b1fd-4e36-a4f2-6a231f071ecc sftp-tunnel 2025-08-07T20:59:14Z                           ",
+                                           "66ff7d96-b54e-4cac-ab63-29ab8a448309 vitor-sftp  2025-08-27T18:41:44Z 1xgru02, 1xgru19, 2xnvt01 ",
+                                           "e3af5d94-25b1-4085-9e3a-97c82d2a6ac4 wsl-nginx   2025-08-15T18:24:11Z                           "
+                                       ],
+                        "TunnelInfo":  [
+                                           "NAME:     vitor-sftp",
+                                           "ID:       66ff7d96-b54e-4cac-ab63-29ab8a448309",
+                                           "CREATED:  2025-08-27 18:41:44.218425 +0000 UTC",
+                                           "",
+                                           "CONNECTOR ID                         CREATED              ARCHITECTURE  VERSION  ORIGIN IP      EDGE                      ",
+                                           "47862372-8adf-4f39-8f1c-855dca2cc98d 2025-09-10T03:41:44Z windows_amd64 2025.8.1 131.161.144.86 1xgru02, 1xgru19, 2xnvt01 "
+                                       ]
+                    },
+    "DNS":  {
+                "A":  [
+                          {
+                              "Name":  "app.vitorroman.com.br",
+                              "IPAddress":  "104.21.45.197",
+                              "TTL":  173
+                          },
+                          {
+                              "Name":  "app.vitorroman.com.br",
+                              "IPAddress":  "172.67.218.128",
+                              "TTL":  173
+                          }
+                      ],
+                "AAAA":  [
+                             {
+                                 "Name":  "app.vitorroman.com.br",
+                                 "IPAddress":  "2606:4700:3033::ac43:da80",
+                                 "TTL":  181
+                             },
+                             {
+                                 "Name":  "app.vitorroman.com.br",
+                                 "IPAddress":  "2606:4700:3033::6815:2dc5",
+                                 "TTL":  181
+                             }
+                         ],
+                "CNAME":  {
+                              "Name":  "vitorroman.com.br",
+                              "NameHost":  null,
+                              "TTL":  1673
+                          }
+            },
+    "ListeningTCP":  [
+                         {
+                             "LocalAddress":  "127.0.0.1",
+                             "LocalPort":  99,
+                             "OwningProcess":  6980,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  135,
+                             "OwningProcess":  1056,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  135,
+                             "OwningProcess":  1056,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "192.168.0.9",
+                             "LocalPort":  139,
+                             "OwningProcess":  4,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  445,
+                             "OwningProcess":  4,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  554,
+                             "OwningProcess":  4496,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  554,
+                             "OwningProcess":  4496,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  2869,
+                             "OwningProcess":  4,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  5040,
+                             "OwningProcess":  6460,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  7070,
+                             "OwningProcess":  3908,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  7680,
+                             "OwningProcess":  13940,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "127.0.0.1",
+                             "LocalPort":  7768,
+                             "OwningProcess":  11836,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "127.0.0.1",
+                             "LocalPort":  8000,
+                             "OwningProcess":  3732,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  10243,
+                             "OwningProcess":  4,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "127.0.0.1",
+                             "LocalPort":  20241,
+                             "OwningProcess":  6140,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  28252,
+                             "OwningProcess":  3168,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  49664,
+                             "OwningProcess":  896,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  49664,
+                             "OwningProcess":  896,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  49665,
+                             "OwningProcess":  768,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  49665,
+                             "OwningProcess":  768,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  49666,
+                             "OwningProcess":  1548,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  49666,
+                             "OwningProcess":  1548,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  49667,
+                             "OwningProcess":  2044,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  49667,
+                             "OwningProcess":  2044,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  49668,
+                             "OwningProcess":  3660,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  49668,
+                             "OwningProcess":  3660,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "::",
+                             "LocalPort":  49669,
+                             "OwningProcess":  848,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  49669,
+                             "OwningProcess":  848,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "127.0.0.1",
+                             "LocalPort":  50911,
+                             "OwningProcess":  3304,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "127.0.0.1",
+                             "LocalPort":  50912,
+                             "OwningProcess":  3816,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  54034,
+                             "OwningProcess":  11836,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "0.0.0.0",
+                             "LocalPort":  57621,
+                             "OwningProcess":  11836,
+                             "State":  2
+                         },
+                         {
+                             "LocalAddress":  "127.0.0.1",
+                             "LocalPort":  59137,
+                             "OwningProcess":  13148,
+                             "State":  2
+                         }
+                     ]
+}

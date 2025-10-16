@@ -1,0 +1,63 @@
+﻿{
+    "When_UTC":  "2025-09-08T19:36:44Z",
+    "Paths":  {
+                  "Root":  "C:\\link-seguro-refeito",
+                  "CloudflaredConfig":  "C:\\Users\\Noeli\\.cloudflared\\config.yml",
+                  "Logs":  "C:\\link-seguro-refeito\\reports\\logs"
+              },
+    "Versions":  {
+                     "Cloudflared":  "cloudflared version 2025.8.1 (built 2025-08-21-1534 UTC)",
+                     "DockerCompose":  "n/a",
+                     "Uvicorn":  "Running uvicorn 0.30.1 with CPython 3.10.4 on Windows",
+                     "Python":  "Python 3.10.4"
+                 },
+    "Processes":  {
+                      "Cloudflared":  true,
+                      "UvicornPy":  true,
+                      "UvicornExe":  false
+                  },
+    "Ports":  {
+                  "P8000":  true,
+                  "P20242":  false,
+                  "P99":  true
+              },
+    "LocalHealthz":  {
+                         "OK":  true,
+                         "Status":  200
+                     },
+    "LocalChecks":  {
+                        "SafeUrlDecision":  "safe",
+                        "PhishDecision":  "dangerous",
+                        "PhishSource":  "heuristics",
+                        "SafeUrlSource":  "positive_signals"
+                    },
+    "PublicChecks":  {
+                         "HealthzStatus":  200,
+                         "RootStatus":  200
+                     },
+    "DNS":  {
+                "CNAME":  "",
+                "AAAA":  "2606:4700:3033::6815:2dc5; 2606:4700:3033::ac43:da80",
+                "A":  "104.21.45.197; 172.67.218.128"
+            },
+    "CloudflaredConfig":  {
+                              "CertPemExists":  true,
+                              "CredJsonExists":  true,
+                              "TunnelUUID":  "66ff7d96-b54e-4cac-ab63-29ab8a448309"
+                          },
+    "MetricsSnippet":  {
+
+                       },
+    "Logs":  {
+                 "UvicornLog":  "C:\\link-seguro-refeito\\reports\\logs\\uvicorn-20250908-163159.out.log",
+                 "UvicornTail":  "INFO:     127.0.0.1:50564 - \"GET /healthz HTTP/1.1\" 200 OK\nINFO:     2804:30c:d1f:e901:c1df:fedb:b22b:aa5:0 - \"GET /healthz HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:50605 - \"GET /healthz HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:50605 - \"POST /validar_link HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:50605 - \"POST /validar_link HTTP/1.1\" 200 OK\nINFO:     2804:30c:d1f:e901:c1df:fedb:b22b:aa5:0 - \"GET /healthz HTTP/1.1\" 200 OK",
+                 "CloudflaredTail":  "",
+                 "CloudflaredLog":  "C:\\link-seguro-refeito\\reports\\logs\\cloudflared-20250908-163159.out.log"
+             },
+    "Summary":  {
+                    "Backend_OK":  "PASS",
+                    "Cloudflared_OK":  "PASS",
+                    "Frontend99_OK":  "PASS",
+                    "Public_OK":  "PASS"
+                }
+}
