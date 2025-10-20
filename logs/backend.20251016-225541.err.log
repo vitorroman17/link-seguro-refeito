@@ -1,0 +1,14 @@
+INFO:     Started server process [14796]
+INFO:     Waiting for application startup.
+ERROR:    Traceback (most recent call last):
+  File "C:\link-seguro-refeito\.venv\lib\site-packages\starlette\routing.py", line 732, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+  File "C:\link-seguro-refeito\.venv\lib\site-packages\starlette\routing.py", line 608, in __aenter__
+    await self._router.startup()
+  File "C:\link-seguro-refeito\.venv\lib\site-packages\starlette\routing.py", line 709, in startup
+    await handler()
+  File "C:\link-seguro-refeito\backend\app.py", line 208, in __linkseguro_init_db
+    logdb.init_db()
+NameError: name 'logdb' is not defined
+
+ERROR:    Application startup failed. Exiting.

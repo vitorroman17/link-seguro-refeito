@@ -35,10 +35,10 @@ class H(http.server.SimpleHTTPRequestHandler):
         url = urllib.parse.urlsplit(self.path)
         if url.path.endswith(".js"):
             self.send_header("Content-Type", "application/javascript; charset=utf-8")
-            self.send_header("Cache-Control", "public, max-age=604800")
+            self.send_header("Cache-Control", "no-store, max-age=0")
         elif url.path.endswith(".css"):
             self.send_header("Content-Type", "text/css; charset=utf-8")
-            self.send_header("Cache-Control", "public, max-age=604800")
+            self.send_header("Cache-Control", "no-store, max-age=0")
         elif url.path.endswith(".html") or url.path in ('', '/'):
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Cache-Control", "no-store")

@@ -1,0 +1,11 @@
+::ffff:127.0.0.1 - - [16/Oct/2025 20:50:56] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [16/Oct/2025 20:51:22] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [16/Oct/2025 21:00:59] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [16/Oct/2025 21:02:57] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [16/Oct/2025 21:02:58] code 404, message File not found
+::ffff:127.0.0.1 - - [16/Oct/2025 21:02:58] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [16/Oct/2025 21:02:58] code 404, message File not found
+::ffff:127.0.0.1 - - [16/Oct/2025 21:02:58] code 404, message File not found
+::ffff:127.0.0.1 - - [16/Oct/2025 21:02:58] "GET /favicon.ico HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [16/Oct/2025 21:02:58] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [16/Oct/2025 21:35:20] "GET / HTTP/1.1" 304 -

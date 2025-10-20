@@ -10,7 +10,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if path.endswith(".html") or path.endswith("/") or path == "/":
             self.send_header("Cache-Control", "no-store, max-age=0")
         elif path.endswith(".js") or path.endswith(".css") or "script." in path:
-            self.send_header("Cache-Control", "public, max-age=31536000, immutable")
+            
         super().end_headers()
     def log_message(self, fmt, *args):
         sys.stdout.write("%s - - [%s] %s\n" % (self.client_address[0], self.log_date_time_string(), fmt%args)); sys.stdout.flush()

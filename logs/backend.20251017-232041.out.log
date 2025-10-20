@@ -1,0 +1,17 @@
+INFO:     127.0.0.1:50572 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50573 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     181.216.112.49:0 - "POST /validar_link HTTP/1.1" 200 OK
+INFO:     159.65.34.100:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     104.236.238.50:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     87.236.176.162:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.247.137.176:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.247.137.162:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     87.236.176.108:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     23.27.145.232:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61619 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61619 - "GET /favicon.ico HTTP/1.1" 404 Not Found
